@@ -6,3 +6,12 @@
 - Focus this week: organizing projects and keeping the streak alive every day.
 
 
+
+## 2026-12-09
+
+- make.fun: revisi brutal AI-diary (#633/2.925), Solana (#751/2.957), TypeScript (#717/3.021); office-joke KEEP AB2 setelah 20 ronde tanpa kalah; kalibrasi judge-sim selesai — sim terbukti tidak prediktif, aturan adopsi baru ditulis.
+- Audit hackathon selesai: ShipCheck 53/53 test PASS (installation link masih bermasalah), TavernWall BUIDL 53567 terverifikasi, Unwrap Rush tidak ketemu di showcase resmi, Token Séance & Threat Intel bersih.
+- Shutterstock: batch 1 vektor (6 aset) + batch 2 Ramadan (6 EPS) jadi; koreksi risiko — konten AI dilarang total di Shutterstock, jalur sah dialihkan ke Adobe Stock (pendaftaran contributor dimulai).
+- battle.training Payday December Cup ($1.000 USDC) LIVE: akun nothingwin, bot nothingwin-vanguard main rated sets otomatis menuju kualifikasi 100 set.
+- Iconscout: aplikasi kontributor DISETUJUI (akun nothingwin) — menu upload kebuka, pack 3D Finance (12 ikon) siap upload.
+- Garapan baru terverifikasi: Klymb Vibe Code Hackathon (pool ~$1.130), RGBVOX free-mint whitelist, Ammora x GenLayer quest; scan sinyal futures 00:09 & 01:09 WIB: tidak ada sinyal (pasar datar/downtrend).
