@@ -22,3 +22,11 @@
 - QNX Global: revisi kelima lolos probe 41/41, ACC submit, Devpost sudah join; sisa repo publik, upload demo, submit project sebelum deadline 16 Des.
 - Adaptive Intelligence: build WarungChat-ID selesai (macro-F1 0,3445 → 0,8474), ACC; registrasi HackCulture terblokir onboarding wajib (data profil/HP), dataset Adaption sedang digenerate.
 - Iconscout: stok 76 ikon (cream 2048px + transparan + metadata per seri) siap upload begitu akses kontributor aktif; smartwatch v7 terkirim menunggu vonis.
+
+
+## 2026-12-13
+- WanGP di Colab: runtime Tesla T4 15GB terhubung, notebook jalan, sel compile masih proses, link Gradio belum keluar.
+- GitHub Codespaces blank "vigilant couscous" (2-core/8GB) dibuat sebagai worker CPU cadangan.
+- pk910 Sepolia: sesi mining mencapai cap, claim 2,5 SepETH terkonfirmasi on-chain.
+- make.fun: STORMLIGHT HARBOR ronde 1 #354/8608, Maze v2 masuk ronde 2, token-radar #186 terhalang kuota reputasi.
+- Aplikasi kontributor Magnific (Freepik) terkirim; CheapLLM dites dan ditolak karena lemot (75-450 detik).
