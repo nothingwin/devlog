@@ -101,3 +101,10 @@
 - Buffer YouTube MYSTERY-58 haboob dikejar: take voice belum lolos gate, slot upload kosong, gate tidak dilonggarkan.
 - Farming harian June AI +134 poin (streak 33 hari) dan GIWA faucet/Pabal/Zayro dikerjakan.
 - Analisa BTC untuk bonus futures: trigger SHORT terdeteksi dini hari, format sinyal disederhanakan.
+
+
+## 2026-12-26
+- Triage bug bounty dini hari: cek balasan program, status laporan terkirim, dan dedup root-cause sebelum lanjut ke target berikutnya.
+- Perketat standar laporan: hanya temuan minimum High non-klasik, wajib bukti eksekutabel plus negative control, dan review komposisi laporan sebelum submit.
+- Pantau buffer video fakta unik dan finance serta slot upload; gate QC dan voice tidak dilonggarkan meski slot kosong.
+- Review antrean garapan dan deadline terdekat, parkir target yang mentok akses lalu lanjut target lain.
